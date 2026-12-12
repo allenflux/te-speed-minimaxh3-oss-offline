@@ -1,0 +1,15 @@
+[project]
+name = "te-speed-minimaxh3-oss-offline"
+description = "Offline-ready, memory-guarded repackaging of TE-Speed-MiniMaxH3-OSS with zero startup pip/network side effects and preflight RAM/VRAM OOM guards."
+version = "1.0.1"
+license = { file = "LICENSE" }
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/allenflux/te-speed-minimaxh3-oss-offline"
+Upstream = "https://github.com/HELPMEEADICE/TE-Speed-MiniMaxH3-OSS.git"
+
+[tool.comfy]
+PublisherId = "thirdparty"
+DisplayName = "TE-Speed-MiniMaxH3-OSS (Offline)"
+Icon = ""
